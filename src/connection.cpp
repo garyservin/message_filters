@@ -32,7 +32,7 @@
 *  POSSIBILITY OF SUCH DAMAGE.
 *********************************************************************/
 
-#include "message_filters/connection.h"
+#include "message_filters/connection.hpp"
 
 namespace message_filters
 {
